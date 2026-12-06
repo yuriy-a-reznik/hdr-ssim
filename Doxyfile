@@ -1,0 +1,18 @@
+# Doxygen configuration for HDR-SSIM
+PROJECT_NAME           = "HDR-SSIM"
+PROJECT_BRIEF          = "SSIM with constants set for the display (C89)"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = src paper README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+FILE_PATTERNS          = *.h *.c *.md
+OPTIMIZE_OUTPUT_FOR_C  = YES
+ALIASES                = "license=\par License:^^"
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = YES
+JAVADOC_AUTOBRIEF      = NO
+QT_AUTOBRIEF           = NO
+GENERATE_LATEX         = NO
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = YES
