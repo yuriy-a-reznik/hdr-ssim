@@ -1,4 +1,4 @@
-# HDR-SSIM — Display-aware SSIM for SDR, PQ and HLG
+# HDR-SSIM: Display-aware SSIM for SDR, PQ and HLG
 
 Reference implementation accompanying the paper
 
@@ -8,11 +8,9 @@ Reference implementation accompanying the paper
 SSIM is computed on pixel values, and its two constants were chosen for
 SDR images. The paper shows that the constants set contrast thresholds,
 and that the same constants set different thresholds on different
-displays. It gives the constants that set the same thresholds on every
-display: those that the original constants set on an SDR display with
-white at 100 cd/m². This package computes these constants, and SSIM with
-them, for SDR displays, for the SMPTE ST 2084 quantizer (PQ) and for
-hybrid log-gamma (HLG). It is in C89 and needs only libm.
+displays. It also shows how to compute SSIM constants such that the 
+correspnding contrast thresholds stay the same on all displays. 
+This package provides reference implementation of the proposed modification of SSIM. 
 
 ## The formulas
 
